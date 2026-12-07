@@ -1,3 +1,4 @@
+const computeEffectiveTldPlusOne = require('computeEffectiveTldPlusOne');
 const encodeUriComponent = require('encodeUriComponent');
 const generateRandom = require('generateRandom');
 const getAllEventData = require('getAllEventData');
@@ -6,6 +7,7 @@ const getRequestHeader = require('getRequestHeader');
 const getTimestampMillis = require('getTimestampMillis');
 const getType = require('getType');
 const JSON = require('JSON');
+const makeInteger = require('makeInteger');
 const makeNumber = require('makeNumber');
 const makeString = require('makeString');
 const Object = require('Object');
@@ -50,8 +52,10 @@ if (usePostRequest) {
 
 if (data.requestHeaders && data.requestHeaders.length) {
   data.requestHeaders.forEach((header) => {
-    if (usePostRequest && makeString(header.name).toLowerCase() === 'content-type') return;
-    headers[header.name] = header.value;
+    const isContentType = makeString(header.name).toLowerCase() === 'content-type';
+    if (isContentType && usePostRequest) return;
+    // Any casing replaces the default header instead of sending a second Content-Type.
+    headers[isContentType ? 'Content-Type' : header.name] = header.value;
   });
 }
 
@@ -85,6 +89,7 @@ if (data.useOptimisticScenario) {
 /*==============================================================================
 Vendor related functions
 ==============================================================================*/
+
 function getTrackingUrl(data) {
   let trackingUrl = makeString(data.trackingUrl).trim();
   if (trackingUrl.indexOf('ppms.php', trackingUrl.length - 10) === -1) {
@@ -163,16 +168,30 @@ function getVisitorId() {
 
   piwikClientId = normalizeVisitorId(piwikClientId);
 
-  setCookie(piwikClientIdName, piwikClientId, {
-    domain: 'auto',
-    path: '/',
-    sameSite: 'Lax',
-    secure: true,
-    'max-age': 34560000, // 400 days
-    httpOnly: false
-  });
+  setCookie(piwikClientIdName, piwikClientId, getCookieOptions());
 
   return piwikClientId;
+}
+
+// Tags saved before the Cookie Settings section lack these fields and get the same defaults.
+function getCookieOptions() {
+  const DEFAULT_EXPIRATION_DAYS = 400;
+  const expirationDays = makeInteger(data.cookieExpiration);
+
+  return {
+    domain: getCookieDomain(data.cookieDomain, eventData),
+    path: '/',
+    sameSite: data.cookieSameSite || 'Lax',
+    secure: true,
+    'max-age': 60 * 60 * 24 * (expirationDays > 0 ? expirationDays : DEFAULT_EXPIRATION_DAYS),
+    httpOnly: isUIFieldTrue(data.useHttpOnlyCookie)
+  };
+}
+
+function getCookieDomain(cookieDomain, eventData) {
+  return !cookieDomain || cookieDomain === 'auto'
+    ? computeEffectiveTldPlusOne(eventData.page_location || getRequestHeader('referer')) || 'auto'
+    : cookieDomain;
 }
 
 function getPageViewId() {
@@ -248,6 +267,12 @@ function getAnonymousTrackingParams() {
   };
 }
 
+function getEventValue() {
+  const prefixedValue = getPrefixedParam('e_v');
+  if (isValidValue(prefixedValue)) return prefixedValue;
+  return eventData.value;
+}
+
 function getPrefixedParam(key) {
   const value = eventData[PIWIK_PARAM_PREFIX + key];
   return isValidValue(value) ? value : undefined;
@@ -304,16 +329,13 @@ function getEcommerceParams() {
 
 function getLegacyEcommerceParams() {
   const ui = data.enableEcommerceTracking ? data : {};
-  const orderId =
-    ui.ec_id || getPrefixedParam('ec_id') || eventData.ec_id || eventData.transaction_id;
-
-  const sendLegacyGoal =
-    data.enableEcommerceTracking && (data.eventType !== 'inherit' || isValidValue(orderId));
+  // Inherited events never send idgoal=0: a refund carries an order ID but is not an order.
+  const sendLegacyGoal = data.enableEcommerceTracking && data.eventType !== 'inherit';
 
   return {
     idgoal: sendLegacyGoal ? 0 : eventData.idgoal,
     revenue: ui.revenue || getPrefixedParam('revenue') || eventData.revenue || eventData.value,
-    ec_id: orderId,
+    ec_id: ui.ec_id || getPrefixedParam('ec_id') || eventData.ec_id || eventData.transaction_id,
     ec_items: isValidValue(ui.ec_products) ? normalizeProducts(ui.ec_products) : getLegacyECItems(),
     ec_st: ui.ec_st || getPrefixedParam('ec_st') || eventData.ec_st || eventData.value,
     ec_tx: ui.ec_tx || getPrefixedParam('ec_tx') || eventData.ec_tx || eventData.tax,
@@ -425,7 +447,6 @@ function getPiwikParams() {
     url: eventData.page_location || eventData.url,
     _id: visitorId,
     r: makeString(generateRandom(100000000, 999999999)),
-    rand: eventData['x-ga-page_id'],
     apiv: eventData.apiv || 1,
 
     // Optional User info
@@ -472,11 +493,7 @@ function getPiwikParams() {
     e_c: isCustomEvent ? eventNameData.e_c : undefined,
     e_a: isCustomEvent ? eventNameData.e_a : undefined,
     e_n: isCustomEvent ? eventNameData.e_n : undefined,
-    e_v: isCustomEvent
-      ? isValidValue(getPrefixedParam('e_v'))
-        ? getPrefixedParam('e_v')
-        : eventData.value
-      : undefined,
+    e_v: isCustomEvent ? getEventValue() : undefined,
 
     // Optional Content Tracking info
     c_n: eventData.c_n,
@@ -485,7 +502,6 @@ function getPiwikParams() {
     c_i: eventData.c_i,
 
     // Other parameters
-    token_auth: data.tokenAuth,
     cip: data.cip || eventData.cip || eventData.ip_override,
     cdt: eventData.cdt,
     country: eventData.country,
@@ -493,7 +509,6 @@ function getPiwikParams() {
     city: eventData.city,
     lat: eventData.lat,
     lon: eventData.lon || eventData.long,
-    long: eventData.long,
 
     // Media Analytics
     ma_id: eventData.ma_id,
@@ -562,7 +577,12 @@ function isConsentGivenOrNotRequired(data, eventData) {
 
 function isValidValue(value) {
   const valueType = getType(value);
-  return valueType !== 'undefined' && valueType !== 'null' && value !== '' && value === value;
+  if (valueType === 'null' || valueType === 'undefined' || value !== value) return false;
+  return value !== '' && value !== 'undefined' && value !== 'null';
+}
+
+function isUIFieldTrue(field) {
+  return [true, 'true'].indexOf(field) !== -1;
 }
 
 function hasOnlyChars(value, length, allowedChars) {

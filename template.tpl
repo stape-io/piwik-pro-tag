@@ -13,13 +13,13 @@ ___INFO___
   "id": "cvt_temp_public_id",
   "version": 1,
   "securityGroups": [],
-  "displayName": "PiwikPro by Stape",
+  "displayName": "Piwik PRO",
   "brand": {
     "id": "brand_dummy",
     "displayName": "stape.io",
     "thumbnail": "data:image/png;base64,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\u003d"
   },
-  "description": "Tag that sends the event data from the GA4/Data/PiwikPro client to PiwikPro.",
+  "description": "Sends events from the GA4, Data or Piwik PRO client to the Piwik PRO Tracking API.",
   "containerContexts": [
     "SERVER"
   ]
@@ -42,7 +42,7 @@ ___TEMPLATE_PARAMETERS___
         "radioItems": [
           {
             "value": "inherit",
-            "displayValue": "Inherit from client"
+            "displayValue": "Inherit from Client"
           },
           {
             "value": "custom",
@@ -118,35 +118,29 @@ ___TEMPLATE_PARAMETERS___
             "args": [
               "^https://.*"
             ]
-          },
-          {
-            "type": "REGEX",
-            "args": [
-              ".*\\/$"
-            ]
           }
-        ]
+        ],
+        "help": "Your Piwik PRO account address, for example \u003ci\u003ehttps://example.piwik.pro/\u003c/i\u003e, or your custom tracking domain. The tag adds \u003ci\u003eppms.php\u003c/i\u003e when the address does not already end with it."
       },
       {
         "type": "TEXT",
         "name": "siteId",
         "displayName": "Site ID",
         "simpleValueType": true,
-        "help": "The ID of the website we\u0027re tracking a visit/action for."
-      },
-      {
-        "type": "TEXT",
-        "name": "tokenAuth",
-        "displayName": "Auth Token (deprecated)",
-        "simpleValueType": true,
-        "help": "No longer required by the Piwik PRO Tracking API. The visitor IP (\u003ci\u003ecip\u003c/i\u003e) is sent without it. If set, it is still sent as \u003ci\u003etoken_auth\u003c/i\u003e for backwards compatibility."
+        "valueHint": "123e4567-e89b-12d3-a456-426614174000",
+        "help": "Your Piwik PRO Site ID (App ID).",
+        "valueValidators": [
+          {
+            "type": "NON_EMPTY"
+          }
+        ]
       },
       {
         "type": "CHECKBOX",
         "name": "enableEcommerceTracking",
         "checkboxText": "Enable Ecommerce Tracking",
         "simpleValueType": true,
-        "help": "When enabled, GA4 ecommerce events are sent as Piwik PRO ecommerce events (\u003ci\u003eview_item\u003c/i\u003e → product-detail-view, \u003ci\u003eadd_to_cart\u003c/i\u003e → add-to-cart, \u003ci\u003eremove_from_cart\u003c/i\u003e → remove-from-cart, \u003ci\u003eview_cart\u003c/i\u003e / \u003ci\u003ebegin_checkout\u003c/i\u003e / \u003ci\u003eadd_shipping_info\u003c/i\u003e / \u003ci\u003eadd_payment_info\u003c/i\u003e → cart-update, \u003ci\u003epurchase\u003c/i\u003e → order). Use the \u003cb\u003eEcommerce\u003c/b\u003e section to override the inherited values."
+        "help": "Turns GA4 ecommerce events into Piwik PRO ecommerce events: \u003ci\u003eview_item\u003c/i\u003e → product-detail-view, \u003ci\u003eadd_to_cart\u003c/i\u003e → add-to-cart, \u003ci\u003eremove_from_cart\u003c/i\u003e → remove-from-cart, \u003ci\u003eview_cart\u003c/i\u003e, \u003ci\u003ebegin_checkout\u003c/i\u003e, \u003ci\u003eadd_shipping_info\u003c/i\u003e and \u003ci\u003eadd_payment_info\u003c/i\u003e → cart-update, \u003ci\u003epurchase\u003c/i\u003e → order. Fields filled in the \u003cb\u003eEcommerce\u003c/b\u003e section take priority over the event data."
       },
       {
         "type": "CHECKBOX",
@@ -166,7 +160,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "LABEL",
         "name": "ecommerceLabel",
-        "displayName": "By default, ecommerce data is inherited from the Client. Anything you set here will override the inherited values. \u003ca href\u003d\"https://help.piwik.pro/support/getting-started/track-ecommerce/\"\u003eRead more\u003c/a\u003e."
+        "displayName": "Empty fields take their value from the event data sent by the Client. Filled fields take priority. \u003ca href\u003d\"https://help.piwik.pro/support/getting-started/track-ecommerce/\"\u003eEcommerce tracking guide\u003c/a\u003e."
       },
       {
         "type": "SELECT",
@@ -197,49 +191,49 @@ ___TEMPLATE_PARAMETERS___
         ],
         "simpleValueType": true,
         "notSetText": "Inherit from Client",
-        "help": "If you select \"Inherit from Client\", the tag will automatically map a valid \u003cstrong\u003eGA4 Ecommerce event name\u003c/strong\u003e to its corresponding Event Type value in Piwik PRO (only when \u003cb\u003eEvent Name Setup Method\u003c/b\u003e is \u003ci\u003eInherit from client\u003c/i\u003e). With a \u003ci\u003eCustom\u003c/i\u003e event name setup, choose a type here to send a Piwik PRO ecommerce event; otherwise the legacy cart tracking (\u003ci\u003eidgoal\u003d0\u003c/i\u003e) is kept. If the Piwik PRO Client is used, this option will automatically use the \u003ccode\u003ee_t\u003c/code\u003e value produced by the Client."
+        "help": "Pick a type to send every event of this tag as that ecommerce event. With \"Inherit from Client\", the type comes from the event, but only when \u003cb\u003eEvent Name Setup Method\u003c/b\u003e is \u003ci\u003eInherit from Client\u003c/i\u003e: the GA4 event name is converted first, and when it has no match, the \u003ci\u003ee_t\u003c/i\u003e value from a Piwik PRO Client is used. With a \u003ci\u003eCustom\u003c/i\u003e setup and no type picked, the tag uses legacy ecommerce tracking (\u003ci\u003eidgoal\u003d0\u003c/i\u003e)."
       },
       {
         "type": "TEXT",
         "name": "ec_id",
         "displayName": "Order ID",
         "simpleValueType": true,
-        "help": "Leave empty to inherit from the Client (\u003ci\u003etransaction_id\u003c/i\u003e on order events)."
+        "help": "Unique identifier of the order. When empty, the event\u0027s \u003ci\u003etransaction_id\u003c/i\u003e is used on order events."
       },
       {
         "type": "TEXT",
         "name": "revenue",
         "displayName": "Revenue",
         "simpleValueType": true,
-        "help": "Grand total of the order or cart. Leave empty to inherit from the Client (\u003ci\u003evalue\u003c/i\u003e on order and cart-update events)."
+        "help": "Grand total of the order or cart. When empty, the event\u0027s \u003ci\u003evalue\u003c/i\u003e is used on order and cart-update events."
       },
       {
         "type": "TEXT",
         "name": "ec_st",
         "displayName": "Sub-total",
         "simpleValueType": true,
-        "help": "Total order cost minus shipping. Leave empty to inherit from the Client."
+        "help": "Order amount without shipping costs. When empty, the event\u0027s \u003ci\u003evalue\u003c/i\u003e is used on order and cart-update events."
       },
       {
         "type": "TEXT",
         "name": "ec_sh",
         "displayName": "Shipping",
         "simpleValueType": true,
-        "help": "Order shipping cost. Leave empty to inherit from the Client (\u003ci\u003eshipping\u003c/i\u003e)."
+        "help": "Shipping costs of the order. When empty, the event\u0027s \u003ci\u003eshipping\u003c/i\u003e is used on order and cart-update events."
       },
       {
         "type": "TEXT",
         "name": "ec_tx",
         "displayName": "Tax",
         "simpleValueType": true,
-        "help": "Order tax. Leave empty to inherit from the Client (\u003ci\u003etax\u003c/i\u003e)."
+        "help": "Taxes on the order. When empty, the event\u0027s \u003ci\u003etax\u003c/i\u003e is used on order and cart-update events."
       },
       {
         "type": "TEXT",
         "name": "ec_dt",
         "displayName": "Discount",
         "simpleValueType": true,
-        "help": "Discount amount. Leave empty to inherit from the Client (\u003ci\u003ediscount_amount\u003c/i\u003e)."
+        "help": "Discount applied to the order. When empty, the event\u0027s \u003ci\u003ediscount_amount\u003c/i\u003e is used on order and cart-update events."
       },
       {
         "type": "SELECT",
@@ -249,7 +243,7 @@ ___TEMPLATE_PARAMETERS___
         "selectItems": [],
         "simpleValueType": true,
         "notSetText": "Inherit from Client",
-        "help": "Set to a variable that returns an \u003cstrong\u003earray\u003c/strong\u003e of \u003ca href\u003d\"https://developers.google.com/tag-platform/gtagjs/reference/events#purchase_item\"\u003ecorrectly formatted GA4 \u003ccode\u003eitem\u003c/code\u003e objects\u003c/a\u003e (or Piwik PRO product arrays). Choose \"Inherit from Client\" to use the event \u003ci\u003eitems\u003c/i\u003e."
+        "help": "Pick a variable holding an \u003cstrong\u003earray\u003c/strong\u003e of \u003ca href\u003d\"https://developers.google.com/tag-platform/gtagjs/reference/events#purchase_item\"\u003eGA4 \u003ccode\u003eitem\u003c/code\u003e objects\u003c/a\u003e or of Piwik PRO product arrays. With \"Inherit from Client\", the products come from the event data (\u003ci\u003eitems\u003c/i\u003e, or the Piwik PRO product fields when present)."
       }
     ],
     "enablingConditions": [
@@ -263,13 +257,13 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "customDimGroup",
-    "displayName": "Custom Dimensions \u0026 Variables",
+    "displayName": "Custom Dimensions and Custom Variables",
     "groupStyle": "ZIPPY_CLOSED",
     "subParams": [
       {
         "type": "LABEL",
         "name": "customDimLabel",
-        "displayName": "By default, custom dimensions and variables are inherited from the Client. Anything you set here will override the inherited values."
+        "displayName": "Empty tables keep the values from the event data. Filled rows take priority over them; see the help of each table for details."
       },
       {
         "type": "SIMPLE_TABLE",
@@ -377,21 +371,21 @@ ___TEMPLATE_PARAMETERS___
         "name": "_id",
         "displayName": "Visitor ID",
         "simpleValueType": true,
-        "help": "Set to the Visitor ID. Value should be a hexadecimal string of 16 characters; other values are hashed into one. Leave empty to inherit from the \u003ci\u003e_pk_\u003c/i\u003e cookie or the Client."
+        "help": "A 16-character hexadecimal string. A longer value that starts with 16 hex characters is cut to them; any other value is hashed into that format. When empty, the tag uses the \u003ci\u003e_pk_.{Site ID}\u003c/i\u003e cookie, then the visitor or client ID from the Client. The result is stored in that cookie."
       },
       {
         "type": "TEXT",
         "name": "uid",
         "displayName": "User ID",
         "simpleValueType": true,
-        "help": "Set to a login or authentication ID that persists across devices or within the application. Leave empty to inherit from the Client (\u003ci\u003euser_id\u003c/i\u003e). \u003ca href\u003d\"https://help.piwik.pro/support/getting-started/userid/\"\u003eRead more\u003c/a\u003e."
+        "help": "An ID for the logged-in user that stays the same across devices and sessions. When empty, the event\u0027s \u003ci\u003euser_id\u003c/i\u003e is used. \u003ca href\u003d\"https://help.piwik.pro/support/getting-started/userid/\"\u003eRead more\u003c/a\u003e."
       },
       {
         "type": "TEXT",
         "name": "cip",
-        "displayName": "Override User IP",
+        "displayName": "User IP Address",
         "simpleValueType": true,
-        "help": "Set to a custom IP address (IPv4 or IPv6) to override the IP address gathered from the request. Leave empty to inherit from the Client (\u003ci\u003eip_override\u003c/i\u003e)."
+        "help": "IP address (IPv4 or IPv6) to report instead of the one taken from the request. When empty, the event\u0027s \u003ci\u003eip_override\u003c/i\u003e is used."
       },
       {
         "type": "SELECT",
@@ -405,16 +399,99 @@ ___TEMPLATE_PARAMETERS___
           },
           {
             "value": "rmip",
-            "displayValue": "Remove IP (rmip)"
+            "displayValue": "Erase IP (rmip)"
           },
           {
             "value": "uia",
-            "displayValue": "User is anonymous (uia)"
+            "displayValue": "Anonymous user (uia)"
           }
         ],
         "simpleValueType": true,
         "defaultValue": "inherit",
-        "help": "\u003ci\u003euia\u003c/i\u003e masks IP bytes and anonymizes GeoIP below country level. \u003ci\u003ermip\u003c/i\u003e erases IP information before processing. \u003ca href\u003d\"https://developers.piwik.pro/reference/get_ppms-php\"\u003eRead more\u003c/a\u003e."
+        "help": "\u003ci\u003euia\u003c/i\u003e: Piwik PRO masks every byte of the IP and keeps location data only down to country level. \u003ci\u003ermip\u003c/i\u003e: Piwik PRO erases the IP before the hit is processed. \u003ca href\u003d\"https://developers.piwik.pro/reference/get_ppms-php\"\u003eRead more\u003c/a\u003e."
+      }
+    ]
+  },
+  {
+    "type": "GROUP",
+    "name": "cookieSettingsGroup",
+    "displayName": "Cookie Settings",
+    "groupStyle": "ZIPPY_CLOSED",
+    "subParams": [
+      {
+        "type": "LABEL",
+        "name": "cookieSettingsLabel",
+        "displayName": "Settings of the \u003ci\u003e_pk_.{Site ID}\u003c/i\u003e cookie, where the tag stores the Visitor ID."
+      },
+      {
+        "type": "TEXT",
+        "name": "cookieDomain",
+        "displayName": "Cookie Domain",
+        "simpleValueType": true,
+        "valueHint": "example.com",
+        "defaultValue": "auto",
+        "help": "Use this option to override the cookie domain.\n\u003cbr\u003e\nEnter your website\u0027s top-level domain as a fixed value (e.g., example.com).\n\u003cbr\u003e\nIf left as \u003ci\u003eauto\u003c/i\u003e, the domain is determined automatically using the following priority:\n\u003cul\u003e\n\u003cli\u003eDomain of the \u003ci\u003epage_location\u003c/i\u003e Event Data parameter (if present).\u003c/li\u003e\n\u003cli\u003eDomain of the \u003ci\u003eReferer\u003c/i\u003e header (if present).\u003c/li\u003e\n\u003cli\u003eDomain of the \u003ci\u003eForwarded\u003c/i\u003e header (if present).\u003c/li\u003e\n\u003cli\u003eDomain of the \u003ci\u003eX-Forwarded-Host\u003c/i\u003e header (if present).\u003c/li\u003e\n\u003cli\u003eDomain of the \u003ci\u003eHost\u003c/i\u003e header.\u003c/li\u003e\n\u003c/ul\u003e",
+        "valueValidators": [
+          {
+            "type": "NON_EMPTY"
+          }
+        ]
+      },
+      {
+        "type": "TEXT",
+        "name": "cookieExpiration",
+        "displayName": "Cookie Expiration",
+        "simpleValueType": true,
+        "defaultValue": 400,
+        "valueUnit": "days",
+        "help": "Number of days the cookie is kept. If the value isn\u0027t a number or is 0 or less, the tag uses 400 days.",
+        "valueValidators": [
+          {
+            "type": "NON_EMPTY"
+          }
+        ]
+      },
+      {
+        "type": "SELECT",
+        "name": "cookieSameSite",
+        "displayName": "Cookie SameSite",
+        "macrosInSelect": false,
+        "selectItems": [
+          {
+            "value": "none",
+            "displayValue": "None"
+          },
+          {
+            "value": "lax",
+            "displayValue": "Lax"
+          },
+          {
+            "value": "strict",
+            "displayValue": "Strict"
+          }
+        ],
+        "simpleValueType": true,
+        "help": "\u003ca href\u003d\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie#samesitesamesite-value\"\u003eLearn more\u003c/a\u003e.",
+        "defaultValue": "lax"
+      },
+      {
+        "type": "SELECT",
+        "name": "useHttpOnlyCookie",
+        "displayName": "Use HttpOnly cookies",
+        "macrosInSelect": true,
+        "selectItems": [
+          {
+            "value": false,
+            "displayValue": "false"
+          },
+          {
+            "value": true,
+            "displayValue": "true"
+          }
+        ],
+        "simpleValueType": true,
+        "defaultValue": false,
+        "help": "Forbids JavaScript from accessing the cookie if \u003ci\u003etrue\u003c/i\u003e."
       }
     ]
   },
@@ -427,7 +504,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "LABEL",
         "name": "eventParametersLabel",
-        "displayName": "Add parameters supported by the \u003ca href\u003d\"https://developers.piwik.pro/reference/get_ppms-php\"\u003ePiwik PRO Tracking API\u003c/a\u003e here. Anything you add to this table will override the previously set (or inherited) parameters. Rows with an empty value are ignored; object and array values are sent as JSON."
+        "displayName": "Any \u003ca href\u003d\"https://developers.piwik.pro/reference/get_ppms-php\"\u003ePiwik PRO Tracking API\u003c/a\u003e parameter can be added here. A row replaces the value the tag would otherwise send for that parameter. Rows with an empty value are skipped, and objects or arrays are sent as JSON."
       },
       {
         "type": "SIMPLE_TABLE",
@@ -519,6 +596,7 @@ ___TEMPLATE_PARAMETERS___
 
 ___SANDBOXED_JS_FOR_SERVER___
 
+const computeEffectiveTldPlusOne = require('computeEffectiveTldPlusOne');
 const encodeUriComponent = require('encodeUriComponent');
 const generateRandom = require('generateRandom');
 const getAllEventData = require('getAllEventData');
@@ -527,6 +605,7 @@ const getRequestHeader = require('getRequestHeader');
 const getTimestampMillis = require('getTimestampMillis');
 const getType = require('getType');
 const JSON = require('JSON');
+const makeInteger = require('makeInteger');
 const makeNumber = require('makeNumber');
 const makeString = require('makeString');
 const Object = require('Object');
@@ -571,8 +650,10 @@ if (usePostRequest) {
 
 if (data.requestHeaders && data.requestHeaders.length) {
   data.requestHeaders.forEach((header) => {
-    if (usePostRequest && makeString(header.name).toLowerCase() === 'content-type') return;
-    headers[header.name] = header.value;
+    const isContentType = makeString(header.name).toLowerCase() === 'content-type';
+    if (isContentType && usePostRequest) return;
+    // Any casing replaces the default header instead of sending a second Content-Type.
+    headers[isContentType ? 'Content-Type' : header.name] = header.value;
   });
 }
 
@@ -606,6 +687,7 @@ if (data.useOptimisticScenario) {
 /*==============================================================================
 Vendor related functions
 ==============================================================================*/
+
 function getTrackingUrl(data) {
   let trackingUrl = makeString(data.trackingUrl).trim();
   if (trackingUrl.indexOf('ppms.php', trackingUrl.length - 10) === -1) {
@@ -684,16 +766,30 @@ function getVisitorId() {
 
   piwikClientId = normalizeVisitorId(piwikClientId);
 
-  setCookie(piwikClientIdName, piwikClientId, {
-    domain: 'auto',
-    path: '/',
-    sameSite: 'Lax',
-    secure: true,
-    'max-age': 34560000, // 400 days
-    httpOnly: false
-  });
+  setCookie(piwikClientIdName, piwikClientId, getCookieOptions());
 
   return piwikClientId;
+}
+
+// Tags saved before the Cookie Settings section lack these fields and get the same defaults.
+function getCookieOptions() {
+  const DEFAULT_EXPIRATION_DAYS = 400;
+  const expirationDays = makeInteger(data.cookieExpiration);
+
+  return {
+    domain: getCookieDomain(data.cookieDomain, eventData),
+    path: '/',
+    sameSite: data.cookieSameSite || 'Lax',
+    secure: true,
+    'max-age': 60 * 60 * 24 * (expirationDays > 0 ? expirationDays : DEFAULT_EXPIRATION_DAYS),
+    httpOnly: isUIFieldTrue(data.useHttpOnlyCookie)
+  };
+}
+
+function getCookieDomain(cookieDomain, eventData) {
+  return !cookieDomain || cookieDomain === 'auto'
+    ? computeEffectiveTldPlusOne(eventData.page_location || getRequestHeader('referer')) || 'auto'
+    : cookieDomain;
 }
 
 function getPageViewId() {
@@ -769,6 +865,12 @@ function getAnonymousTrackingParams() {
   };
 }
 
+function getEventValue() {
+  const prefixedValue = getPrefixedParam('e_v');
+  if (isValidValue(prefixedValue)) return prefixedValue;
+  return eventData.value;
+}
+
 function getPrefixedParam(key) {
   const value = eventData[PIWIK_PARAM_PREFIX + key];
   return isValidValue(value) ? value : undefined;
@@ -825,16 +927,13 @@ function getEcommerceParams() {
 
 function getLegacyEcommerceParams() {
   const ui = data.enableEcommerceTracking ? data : {};
-  const orderId =
-    ui.ec_id || getPrefixedParam('ec_id') || eventData.ec_id || eventData.transaction_id;
-
-  const sendLegacyGoal =
-    data.enableEcommerceTracking && (data.eventType !== 'inherit' || isValidValue(orderId));
+  // Inherited events never send idgoal=0: a refund carries an order ID but is not an order.
+  const sendLegacyGoal = data.enableEcommerceTracking && data.eventType !== 'inherit';
 
   return {
     idgoal: sendLegacyGoal ? 0 : eventData.idgoal,
     revenue: ui.revenue || getPrefixedParam('revenue') || eventData.revenue || eventData.value,
-    ec_id: orderId,
+    ec_id: ui.ec_id || getPrefixedParam('ec_id') || eventData.ec_id || eventData.transaction_id,
     ec_items: isValidValue(ui.ec_products) ? normalizeProducts(ui.ec_products) : getLegacyECItems(),
     ec_st: ui.ec_st || getPrefixedParam('ec_st') || eventData.ec_st || eventData.value,
     ec_tx: ui.ec_tx || getPrefixedParam('ec_tx') || eventData.ec_tx || eventData.tax,
@@ -946,7 +1045,6 @@ function getPiwikParams() {
     url: eventData.page_location || eventData.url,
     _id: visitorId,
     r: makeString(generateRandom(100000000, 999999999)),
-    rand: eventData['x-ga-page_id'],
     apiv: eventData.apiv || 1,
 
     // Optional User info
@@ -993,11 +1091,7 @@ function getPiwikParams() {
     e_c: isCustomEvent ? eventNameData.e_c : undefined,
     e_a: isCustomEvent ? eventNameData.e_a : undefined,
     e_n: isCustomEvent ? eventNameData.e_n : undefined,
-    e_v: isCustomEvent
-      ? isValidValue(getPrefixedParam('e_v'))
-        ? getPrefixedParam('e_v')
-        : eventData.value
-      : undefined,
+    e_v: isCustomEvent ? getEventValue() : undefined,
 
     // Optional Content Tracking info
     c_n: eventData.c_n,
@@ -1006,7 +1100,6 @@ function getPiwikParams() {
     c_i: eventData.c_i,
 
     // Other parameters
-    token_auth: data.tokenAuth,
     cip: data.cip || eventData.cip || eventData.ip_override,
     cdt: eventData.cdt,
     country: eventData.country,
@@ -1014,7 +1107,6 @@ function getPiwikParams() {
     city: eventData.city,
     lat: eventData.lat,
     lon: eventData.lon || eventData.long,
-    long: eventData.long,
 
     // Media Analytics
     ma_id: eventData.ma_id,
@@ -1083,7 +1175,12 @@ function isConsentGivenOrNotRequired(data, eventData) {
 
 function isValidValue(value) {
   const valueType = getType(value);
-  return valueType !== 'undefined' && valueType !== 'null' && value !== '' && value === value;
+  if (valueType === 'null' || valueType === 'undefined' || value !== value) return false;
+  return value !== '' && value !== 'undefined' && value !== 'null';
+}
+
+function isUIFieldTrue(field) {
+  return [true, 'true'].indexOf(field) !== -1;
 }
 
 function hasOnlyChars(value, length, allowedChars) {
@@ -1404,7 +1501,8 @@ scenarios:
               parametersToOverride: [{ name: 'pad', value: 'x' }],
               requestHeaders: [
                 { name: 'X-Custom-Header', value: 'custom' },
-                { name: 'Content-Type', value: 'application/xml' }
+                // Any casing replaces the default Content-Type instead of adding a second header
+                { name: 'content-type', value: 'application/xml' }
               ]
             },
             expectedHeaders: { 'Content-Type': 'application/xml', 'X-Custom-Header': 'custom' }
@@ -1803,8 +1901,8 @@ scenarios:
       assertApi('gtmOnSuccess').wasCalled();
       assertApi('gtmOnFailure').wasNotCalled();
     });
-- name: '[Legacy Ecommerce] Disabled ecommerce and unmapped orders send the legacy
-    params'
+- name: '[Legacy Ecommerce] Disabled ecommerce and unmapped inherited events send
+    the legacy params without idgoal 0'
   code: |-
     [
       {
@@ -1846,7 +1944,7 @@ scenarios:
         }
       },
       {
-        // Unmapped inherited events with an order ID send idgoal 0, Piwik PRO named fields win
+        // An unmapped inherited event with an order ID (refund) is not sent as an order, Piwik PRO named fields win
         data: { enableEcommerceTracking: true },
         eventData: {
           event_name: 'refund',
@@ -1867,7 +1965,7 @@ scenarios:
           items: LEGACY_ITEMS
         },
         expected: {
-          idgoal: '0',
+          idgoal: undefined,
           e_n: 'refund',
           e_v: '100',
           ec_id: 'PP-R-1',
@@ -2104,7 +2202,76 @@ scenarios:
       assertApi('gtmOnSuccess').wasCalled();
       assertApi('gtmOnFailure').wasNotCalled();
     });
-- name: '[User] User ID, IP override, token_auth and anonymous tracking'
+- name: '[User] Cookie Settings change the Visitor ID cookie options'
+  code: |-
+    [
+      {
+        // New tags get the UI defaults, which match the options of older tags
+        data: { cookieDomain: 'auto', cookieExpiration: 400, cookieSameSite: 'lax', useHttpOnlyCookie: false },
+        expected: assign(assign({}, EXPECTED_COOKIE_OPTIONS), { sameSite: 'lax' })
+      },
+      {
+        data: { cookieDomain: 'custom-domain.org', cookieExpiration: '30', cookieSameSite: 'strict', useHttpOnlyCookie: 'true' },
+        expected: {
+          domain: 'custom-domain.org',
+          path: '/',
+          sameSite: 'strict',
+          secure: true,
+          'max-age': 2592000,
+          httpOnly: true
+        }
+      },
+      {
+        // Invalid expirations fall back to 400 days
+        data: { cookieExpiration: 'abc', useHttpOnlyCookie: 'false' },
+        expected: EXPECTED_COOKIE_OPTIONS
+      },
+      {
+        data: { cookieExpiration: '-5' },
+        expected: EXPECTED_COOKIE_OPTIONS
+      },
+      {
+        // auto takes the registrable domain of page_location first
+        data: { cookieDomain: 'auto' },
+        eventData: { page_location: 'https://shop.example.co.uk/product' },
+        referer: 'https://www.referer-site.com/page',
+        expected: assign(assign({}, EXPECTED_COOKIE_OPTIONS), { domain: 'example.co.uk' })
+      },
+      {
+        // Then the Referer header
+        eventData: { page_location: undefined },
+        referer: 'https://www.referer-site.com/page',
+        expected: assign(assign({}, EXPECTED_COOKIE_OPTIONS), { domain: 'referer-site.com' })
+      },
+      {
+        // Without both, GTM resolves auto from the Forwarded, X-Forwarded-Host or Host header
+        eventData: { page_location: undefined },
+        expected: assign(assign({}, EXPECTED_COOKIE_OPTIONS), { domain: 'auto' })
+      }
+    ].forEach((scenario) => {
+      cleanup();
+      setEventData(scenario.eventData);
+      mock('getRequestHeader', (name) => (name === 'referer' ? scenario.referer : undefined));
+      // Captures this run's call only, so a previous scenario can't satisfy the assertion
+      const cookie = {};
+      mock('setCookie', (name, value, options) => {
+        cookie.name = name;
+        cookie.value = value;
+        cookie.options = options;
+      });
+
+      runCode(createMockData(scenario.data));
+
+      assertThat(cookie.name).isEqualTo(COOKIE_NAME);
+      assertThat(cookie.value).isEqualTo(hashHex(CLIENT_ID, 16));
+      assertThat(cookie.options).isEqualTo(scenario.expected);
+    });
+
+    callLater(() => {
+      assertApi('gtmOnSuccess').wasCalled();
+      assertApi('gtmOnFailure').wasNotCalled();
+    });
+- name: '[User] User ID, IP override and anonymous tracking, never token_auth'
   code: |-
     [
       {
@@ -2113,9 +2280,10 @@ scenarios:
         expected: { uid: 'ui-user', cip: '9.9.9.9', token_auth: undefined, uia: '0', rmip: '1' }
       },
       {
+        // An Auth Token stored by an older version of the tag is ignored
         data: { tokenAuth: 'secret-token', anonymous: 'uia' },
         eventData: { uid: 'ev-user', user_id: 'ga-user', rmip: 1 },
-        expected: { uid: 'ev-user', cip: '1.2.3.4', token_auth: 'secret-token', uia: '1', rmip: undefined }
+        expected: { uid: 'ev-user', cip: '1.2.3.4', token_auth: undefined, uia: '1', rmip: undefined }
       },
       {
         data: { anonymous: 'rmip' },
@@ -2165,12 +2333,12 @@ scenarios:
           rec: '2',
           apiv: '3',
           pv_id: 'aBcXyZ',
-          rand: '1234567',
+          rand: undefined,
           search_cats: '["Books","2"]',
           search_cat: undefined,
           search: 'novels',
           lon: '10.5',
-          long: '20.5',
+          long: undefined,
           _rcn: 'Campaign',
           _rck: 'keyword',
           url: 'https://example.com/a',
@@ -2204,7 +2372,7 @@ scenarios:
           search_cats: '["a","b"]',
           search: 'query',
           lon: '20.5',
-          long: '20.5',
+          long: undefined,
           _rcn: 'Store',
           _rck: undefined,
           url: 'https://example.com/b',
@@ -2226,7 +2394,7 @@ scenarios:
         },
         expected: {
           pv_id: hashHex('1234567', 6),
-          rand: '1234567',
+          rand: undefined,
           search_cats: '["x","y"]',
           search_cat: 'z',
           search: 'PP query',
@@ -2322,7 +2490,6 @@ scenarios:
 
     runCode(
       createMockData({
-        tokenAuth: '',
         uid: '',
         cip: '',
         custom_dims: [{ index: '1', value: 'UI dimension' }],
@@ -2403,8 +2570,9 @@ setup: |-
   const USER_AGENT = 'Mozilla/5.0 (Test Agent)';
   const TEXT_CONTENT_TYPE = 'text/plain;charset=UTF-8';
   const TIMESTAMP = 1747945830456;
+  // The domain comes from the default page_location (https://example.com/page)
   const EXPECTED_COOKIE_OPTIONS = {
-    domain: 'auto',
+    domain: 'example.com',
     path: '/',
     sameSite: 'Lax',
     secure: true,
@@ -2572,22 +2740,25 @@ setup: |-
 
 ___NOTES___
 
-2026-11-11 - Change Notes:
+2026-12-07 - Change Notes:
   - Fix ecommerce: GA4 ecommerce events are sent as Piwik PRO ecommerce events (e_t + ec_products)
-  - Add Ecommerce, Custom Dimensions & Variables and User Configuration sections
-  - Deprecate Auth Token: no longer required to send the visitor IP (cip)
+  - Add Ecommerce, Custom Dimensions and Custom Variables, and User Configuration sections
+  - Remove the Auth Token field: token_auth isn't in the Tracking API docs, and the visitor IP (cip) is sent without it
   - Normalize Visitor ID and pv_id to the API formats; forward x-pp-* event data
-  - Send object/array values as JSON; add cur, search_cats, lon and r parameters
-  - Handle Tracking URLs without a trailing slash; an empty Tracking URL fails the tag
+  - Send object/array values as JSON; add cur, search_cats, lon and r parameters and drop the undocumented long and rand
+  - Accept Tracking URLs without a trailing slash (UI and code); an empty Tracking URL fails the tag
   - Skip GTM measurement requests (standard Stape shouldExitEarly checks)
   - Send hits with a query string over 2048 characters as POST with a JSON body
+  - Add a Cookie Settings section (domain, expiration, SameSite, HttpOnly) for the Visitor ID cookie; the auto domain is taken from page_location or the Referer header first, as in other Stape tags
+  - Rename the tag to Piwik PRO, make Site ID required and reword the UI help texts
   - Bump version to sgtm_stape 1.1.0
   - Potential breaking changes:
-    - Ecommerce events no longer send idgoal=0, ec_items or custom event params; page views no longer send idgoal=0 (Custom setups keep it)
+    - Inherited events never send idgoal=0: ecommerce events send e_t + ec_products instead of idgoal=0, ec_items and custom event params, and page views or events with an order ID (e.g. refund) are no longer recorded as carts or orders (Custom setups keep idgoal=0)
     - Page views no longer send e_n=page_view
-    - Visitor IP is sent without an Auth Token
+    - The visitor IP (cip, from ip_override) is sent on every hit, not only with an Auth Token; Anonymous Tracking (uia / rmip) limits it
     - Non-hex Visitor IDs are hashed and the _pk_ cookie rewritten (counted as new visitors once); pv_id values change
     - idgoal, uia, rmip, _cvar and x-pp-* are forwarded from event data; _rcn wins over affiliation, ec_st over value
+    - token_auth, long and rand are no longer sent; a custom Content-Type header in any casing replaces the default one
     - Long hits use POST (custom Content-Type ignored); new read_request permission (referer)
 
 2026-05-25 Change Notes:
